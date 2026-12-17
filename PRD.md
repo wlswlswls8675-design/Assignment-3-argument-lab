@@ -2,7 +2,7 @@
 
 **Product Requirements Document · Version 1.2**
 Introduction to AI Programming — Assignment 3 · Fall 2026
-December 17, 2026 · Revised specification after local verification
+December 17, 2026 · Revised specification after local verification; publication status updated after public verification
 
 **Product promise:** Help learners move from checking an argument to understanding why it succeeds or fails, and to testing a defensible formal revision.
 
@@ -62,7 +62,7 @@ Navigation: persistent links connect Home, Analyzer and Logic Library. Main flow
 - **Decision rules:** Let Γ be the conjunction of premises and C the conclusion. Validity requires `Γ ∧ ¬C` to be unsatisfiable; consistency requires Γ to be satisfiable. Inconsistent premises produce vacuous validity under classical logic and must be clearly flagged.
 - **Refinement:** Search literals and simple implications over existing variables. Retain H only when `Γ ∧ H` is satisfiable and `Γ ∧ H ∧ ¬C` is unsatisfiable. Exclude candidates equivalent to C or redundant with Γ; deduplicate equivalent candidates and prefer shorter expressions. Return up to six candidates; an empty result does not prove that no repair exists.
 - **Guided translation:** Local rules support explicit connectives and negation in Korean and English (up to 4,000 characters). Normalize supported negative forms before variable assignment; flag ambiguous equivalence or negation for review. Require confirmation before applying formulas. Quantifiers, unrestricted prose and factual validation are outside scope.
-- **Verification:** Vitest, Playwright and the TypeScript/Vite build. Acceptance includes correct valid/invalid cases, inconsistent premises, formula limits, counterexample accuracy, repair application and responsive navigation. Final local CLI records report 115 tests passed; public smoke testing remains pending.
+- **Verification:** Vitest, Playwright and the TypeScript/Vite build. Acceptance includes correct valid/invalid cases, inconsistent premises, formula limits, counterexample accuracy, repair application and responsive navigation. Final local CLI records report 115 tests passed. On December 17, 2026, the public Vercel URL returned HTTP 200, its JavaScript and CSS assets returned HTTP 200, and the existing Playwright browser checks passed against that URL.
 
 ## 8. Design Requirements
 
@@ -76,6 +76,6 @@ Use off-white surfaces, navy text and teal accents; pair status colors with expl
 | M2 · Prototype | Parser, truth assignments and formal analysis / complete |
 | M3 · Implementation | Three sections, refinement and guided input / complete |
 | M4 · Verification | Local tests, production build and README / complete |
-| M5 · Publication | GitHub push, Vercel deployment, public checks / pending |
+| M5 · Publication | Source pushed to [GitHub](https://github.com/wlswlswls8675-design/Assignment-3-argument-lab); [Vercel site](https://assignment-3-argument-lab-wq2g.vercel.app/) publicly accessible; deployed-site Playwright checks passed / complete |
 
 **Basis:** Original PRD v1.0, source archive, README, PRD compliance matrix, AI work log and final CLI verification transcript.

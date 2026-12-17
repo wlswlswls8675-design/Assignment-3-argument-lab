@@ -2,7 +2,7 @@
 
 Argument Lab is a client-side learning tool for propositional logic. Students can enter premises and a conclusion, inspect every truth assignment, find counterexamples, and test hypothetical repairs. Formal validity is kept separate from the factual truth of the premises.
 
-**Deployment URL:** _Add the public Vercel URL after deployment._
+**Deployment URL:** https://assignment-3-argument-lab-wq2g.vercel.app/
 
 ## Features
 
@@ -73,6 +73,6 @@ The refinement search considers literals and simple implications over existing v
 
 ## GitHub and Vercel
 
-The project includes `package-lock.json`, `.gitignore`, and `vercel.json`. Vercel should use the Vite framework preset, `npm run build` as the build command, and `dist` as the output directory. No environment variables are required. Import the repository into Vercel, deploy, and then replace the deployment URL placeholder above. No public deployment URL is claimed here.
+The source is published at https://github.com/wlswlswls8675-design/Assignment-3-argument-lab and the static site is deployed at the URL above. The project includes `package-lock.json`, `.gitignore`, and `vercel.json`. Vercel uses the Vite framework preset, `npm run build` as the build command, and `dist` as the output directory. No environment variables are required. The public site returned HTTP 200, its JavaScript and CSS assets loaded, and the existing Playwright browser checks passed against the deployed URL on December 17, 2026.
 
 The repository can be reviewed with `git status` before committing. Do not include `node_modules/`, `dist/`, `.vercel/`, `artifacts/`, or Playwright output in a commit. The source and tests are in `src/`; browser checks are in `scripts/`.
