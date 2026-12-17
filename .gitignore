@@ -1,0 +1,30 @@
+node_modules/
+dist/
+.vercel/
+test-results/
+playwright-report/
+*.local
+*.tsbuildinfo
+artifacts/
+
+# Local archives and submission exports
+*.zip
+*.7z
+*.rar
+*.pdf
+
+# Environment files and credentials
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Other generated files
+coverage/
+.cache/
+*.log
+*.tmp
