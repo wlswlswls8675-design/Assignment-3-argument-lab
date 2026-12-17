@@ -4,6 +4,8 @@ Argument Lab is a client-side learning tool for propositional logic. Students ca
 
 **Deployment URL:** https://assignment-3-argument-lab-wq2g.vercel.app/
 
+**Instructor evaluation guide:** [EXAMPLES.md](EXAMPLES.md) provides reproducible inputs and verified expected results for the main workflows.
+
 ## Features
 
 - **Home:** introduction, worked example, and links to the analyzer and library.
